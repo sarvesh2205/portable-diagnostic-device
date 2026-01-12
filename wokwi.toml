@@ -1,0 +1,5 @@
+[wokwi]
+project = "https://wokwi.com/projects/new/esp32"
+
+firmware = ".pio/build/esp32dev/firmware.bin"
+elf = ".pio/build/esp32dev/firmware.elf"

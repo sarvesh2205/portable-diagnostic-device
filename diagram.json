@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "SARVESH V BTech_CyS_IoT",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 150,
+      "left": 220,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    ["esp:3V3", "dht:VCC", "red", []],
+    ["esp:GND", "dht:GND", "black", []],
+    ["esp:GPIO4", "dht:DATA", "green", []]
+  ]
+}
